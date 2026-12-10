@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "key": "adult-ckzy-me",
+      "name": "🔞 CK-资源",
+      "api": "https://ckzy.me/api.php/provide/vod"
+    },
+    {
+      "key": "adult-lbapiby-com",
+      "name": "🔞 AIvin",
+      "api": "http://lbapiby.com/api.php/provide/vod"
+    },
+    {
+      "key": "adult-apidanaizi-com",
+      "name": "🔞 大奶子",
+      "api": "https://apidanaizi.com/api.php/provide/vod"
+    },
+    {
+      "key": "adult-aosikazy-com",
+      "name": "🔞 奥斯卡",
+      "api": "https://aosikazy.com/api.php/provide/vod"
+    },
+    {
+      "key": "adult-xzybb2-com",
+      "name": "🔞 幸资源",
+      "api": "https://xzybb2.com/api.php/provide/vod"
+    },
+    {
+      "key": "adult-msnii-com",
+      "name": "🔞 美少女",
+      "api": "https://www.msnii.com/api/json.php"
+    },
+    {
+      "key": "adult-apilsbzy1-com",
+      "name": "🔞 老色逼",
+      "api": "https://apilsbzy1.com/api.php/provide/vod"
+    },
+    {
+      "key": "adult-pgxdy-com",
+      "name": "🔞 黄AVZY",
+      "api": "https://www.pgxdy.com/api/json.php"
+    },
+    {
+      "key": "adult-155api-com",
+      "name": "🔞 155-资源",
+      "api": "https://155api.com/api.php/provide/vod"
+    },
+    {
+      "key": "adult-91jpzyw-com",
+      "name": "🔞 91-精品",
+      "api": "https://91jpzyw.com/api.php/provide/vod"
+    },
+    {
+      "key": "adult-jkunzyapi-com",
+      "name": "🔞 jkun资源",
+      "api": "https://jkunzyapi.com/api.php/provide/vod"
+    },
+    {
+      "key": "adult-api-souavzyw-net",
+      "name": "🔞 souavZY",
+      "api": "https://api.souavzyw.net/api.php/provide/vod"
+    },
+    {
+      "key": "adult-siwazyw-tv",
+      "name": "🔞 丝袜资源",
+      "api": "https://siwazyw.tv/api.php/provide/vod"
+    },
+    {
+      "key": "adult-lbapi9-com",
+      "name": "🔞 乐播资源",
+      "api": "https://lbapi9.com/api.php/provide/vod"
+    },
+    {
+      "key": "adult-yyzywcj-com",
+      "name": "🔞 优优资源",
+      "api": "https://www.yyzywcj.com/api.php/provide/vod"
+    },
+    {
+      "key": "adult-dadiapi-com",
+      "name": "🔞 大地资源",
+      "api": "https://dadiapi.com/feifei"
+    },
+    {
+      "key": "adult-naixxzy-com",
+      "name": "🔞 奶香资源",
+      "api": "https://Naixxzy.com/api.php/provide/vod"
+    },
+    {
+      "key": "adult-api-xiaojizy-live",
+      "name": "🔞 小鸡资源",
+      "api": "https://api.xiaojizy.live/provide/vod"
+    },
+    {
+      "key": "adult-xingba222-com",
+      "name": "🔞 杏吧资源",
+      "api": "https://xingba222.com/api.php/provide/vod"
+    },
+    {
+      "key": "adult-thzy1-me",
+      "name": "🔞 桃花资源",
+      "api": "https://thzy1.me/api.php/provide/vod"
+    },
+    {
+      "key": "adult-beiyong-slapibf-com",
+      "name": "🔞 森林资源",
+      "api": "https://beiyong.slapibf.com/api.php/provide/vod"
+    },
+    {
+      "key": "adult-api-ddapi-cc",
+      "name": "🔞 滴滴资源",
+      "api": "https://api.ddapi.cc/api.php/provide/vod"
+    },
+    {
+      "key": "adult-apiyutu-com",
+      "name": "🔞 玉兔资源",
+      "api": "https://apiyutu.com/api.php/provide/vod"
+    },
+    {
+      "key": "adult-fhapi9-com",
+      "name": "🔞 番号资源",
+      "api": "http://fhapi9.com/api.php/provide/vod"
+    },
+    {
+      "key": "adult-kxgav-com",
+      "name": "🔞 白嫖资源",
+      "api": "https://www.kxgav.com/api/json.php"
+    },
+    {
+      "key": "adult-api-bwzyz-com",
+      "name": "🔞 百万资源",
+      "api": "https://api.bwzyz.com/api.php/provide/vod"
+    },
+    {
+      "key": "adult-jingpinx-com",
+      "name": "🔞 精品资源",
+      "api": "https://www.jingpinx.com/api.php/provide/vod"
+    },
+    {
+      "key": "adult-xxibaozyw-com",
+      "name": "🔞 细胞资源",
+      "api": "https://www.xxibaozyw.com/api.php/provide/vod"
+    },
+    {
+      "key": "adult-caiji-semaozy-net",
+      "name": "🔞 色猫资源",
+      "api": "https://caiji.semaozy.net/inc/apijson_vod.php/provide/vod"
+    },
+    {
+      "key": "adult-api-douapi-cc",
+      "name": "🔞 豆豆资源",
+      "api": "https://api.douapi.cc/api.php/provide/vod"
+    },
+    {
+      "key": "adult-apilj-com",
+      "name": "🔞 辣椒资源",
+      "api": "https://apilj.com/api.php/provide/vod"
+    },
+    {
+      "key": "adult-xiangjiaozyw-com",
+      "name": "🔞 香蕉资源",
+      "api": "https://www.xiangjiaozyw.com/api.php/provide/vod"
+    },
+    {
+      "key": "adult-shayuapi-com",
+      "name": "🔞 鲨鱼资源",
+      "api": "https://shayuapi.com/api.php/provide/vod"
+    },
+    {
+      "key": "adult-91md-me",
+      "name": "🔞 麻豆视频",
+      "api": "https://91md.me/api.php/provide/vod"
+    },
+    {
+      "key": "adult-hsckzy-xyz",
+      "name": "🔞 黄色仓库",
+      "api": "https://hsckzy.xyz/api.php/provide/vod"
+    },
+    {
+      "key": "adult-heiliaozyapi-com",
+      "name": "🔞 黑料资源",
+      "api": "https://www.heiliaozyapi.com/api.php/provide/vod"
+    }
+  ]
+}
